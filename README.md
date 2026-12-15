@@ -13,6 +13,7 @@ bundled.
 
 Repository: <https://github.com/juanpimg/dsh-plugin-cua-driver-linux>
 Upstream proposal: <https://github.com/deepseek-ai/deepseek-harness/discussions/15720>
+Release: <https://github.com/juanpimg/dsh-plugin-cua-driver-linux/releases/tag/v0.1.0>
 
 ## Requirements
 
