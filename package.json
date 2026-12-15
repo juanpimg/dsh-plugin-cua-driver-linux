@@ -1,0 +1,44 @@
+{
+  "name": "dsh-plugin-cua-driver-linux",
+  "version": "0.1.0",
+  "description": "Adds computer-use tools on Linux through the Cua Driver MCP server",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juanpimg/dsh-plugin-cua-driver-linux.git"
+  },
+  "homepage": "https://github.com/juanpimg/dsh-plugin-cua-driver-linux#readme",
+  "bugs": {
+    "url": "https://github.com/juanpimg/dsh-plugin-cua-driver-linux/issues"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "computer-use",
+    "cua-driver",
+    "linux"
+  ]
+}

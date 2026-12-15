@@ -1,0 +1,13 @@
+- insert:
+    - id: cua-driver-linux
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: cua-driver
+        transport: stdio
+        command: !!js process.env.CUA_DRIVER_BIN || 'cua-driver'
+        args:
+          - mcp
+        env:
+          CUA_DRIVER_RS_ENABLE_WAYLAND: '1'
+        failOnStartupError: true
+      disabled: !!js process.platform !== 'linux'

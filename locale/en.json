@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cua Driver for Linux",
+    "description": "Adds computer-use tools on Linux through the Cua Driver MCP server. Requires an installed Cua Driver (cua-driver on PATH, or CUA_DRIVER_BIN set to the executable) and an unlocked Linux desktop session. Tools appear as mcp__cua-driver__* in a new session; start with health_report to check AT-SPI, Wayland window activation, and screen capture. On KDE Plasma Wayland, load the KWin target helper with cua-driver kwin-capture on and approve the desktop portal prompt when asked. This bundle adds only the MCP tools: the built-in Computer use settings page and live previews remain unavailable on Linux. Turn it off or uninstall it to remove the MCP server.",
+    "detail": "docs/DETAIL.md"
+  }
+}
