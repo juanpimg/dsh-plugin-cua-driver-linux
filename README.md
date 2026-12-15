@@ -12,6 +12,7 @@ Driver's own tool catalog as `mcp__cua-driver__*`; no Host or Client code is
 bundled.
 
 Repository: <https://github.com/juanpimg/dsh-plugin-cua-driver-linux>
+Upstream proposal: <https://github.com/deepseek-ai/deepseek-harness/discussions/15720>
 
 ## Requirements
 
